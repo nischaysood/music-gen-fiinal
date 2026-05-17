@@ -26,7 +26,7 @@ export const auth = betterAuth({
   plugins: [
     polar({
       client: polarClient,
-      createCustomerOnSignUp: true,
+      createCustomerOnSignUp: !!env.POLAR_ACCESS_TOKEN,
       use: [
         checkout({
           products: [
